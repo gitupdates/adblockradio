@@ -25,7 +25,7 @@
     "sqlite3": "^4.1.0",
     "stream-audio-fingerprint": "^1.0.4",
     "stream-tireless-baler": "^1.0.19",
-    "tar": "^4.4.13",
+    "tar": "^8.0.2",
     "zeromq": "^5.1.0",
     "zerorpc": "^0.9.8"
   },
