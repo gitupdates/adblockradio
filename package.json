@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "aws-sdk": "^2.543.0",
-    "electron-builder": "^20.44.4",
+    "electron-builder": "^26.18.0",
     "electron-prebuilt": "^1.4.13",
     "electron-rebuild": "^1.8.6",
     "mocha": "^6.2.1",
