@@ -15,7 +15,7 @@
   "author": "Alexandre Storelli <a_npm@storelli.fr>",
   "license": "MPL-2.0",
   "dependencies": {
-    "@tensorflow/tfjs-node": "^0.3.2",
+    "@tensorflow/tfjs-node": "^4.22.0",
     "abr-log": "^1.0.3",
     "async": "^2.6.3",
     "axios": "^0.18.1",
